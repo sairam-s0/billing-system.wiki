@@ -1,1 +1,3 @@
-# UNDER DEVELOPMENT
+# REQURIMENTS
+- install rust 
+- install javascript 
